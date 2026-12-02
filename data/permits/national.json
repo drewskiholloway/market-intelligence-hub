@@ -1,7 +1,7 @@
 {
   "source": "Census Bureau New Residential Construction (NRC)",
   "sourceUrl": "https://www.census.gov/construction/nrc/xls/newresconst.xlsx",
-  "fetchedAt": "2026-12-01T03:41:41",
+  "fetchedAt": "2026-12-02T11:40:39",
   "unit": "SAAR (thousands of units), United States total",
   "data": {
     "starts": {
