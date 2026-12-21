@@ -1,6 +1,6 @@
 {
-  "period": "2026-04-01",
-  "fetchedAt": "2026-09-23T17:47:08",
+  "period": "2026-07-01",
+  "fetchedAt": "2026-12-21T21:34:45",
   "source": "Redfin U.S. Migration Patterns (quarterly, rolling 3-month window)",
   "sourceUrls": {
     "state": "https://redfin-public-data.s3.us-west-2.amazonaws.com/redfin_data_center/migration_traffic/aggregated/all_states.csv",
@@ -9,361 +9,361 @@
   "unit": "searches (inflow/outflow), rolling 3-month",
   "data": {
     "Alabama": {
-      "inflow": 6537.926237727,
-      "outflow": 4477.240849517,
-      "netFlow": 2060.68538821,
-      "pctSearchingIn": 36.28,
-      "pctSearchingOut": 28.05
+      "inflow": 6347.778332987,
+      "outflow": 4507.544444838,
+      "netFlow": 1840.23388815,
+      "pctSearchingIn": 34.73,
+      "pctSearchingOut": 27.42
     },
     "Alaska": {
-      "inflow": 932.598121271,
-      "outflow": 1465.348880219,
-      "netFlow": -532.750758948,
-      "pctSearchingIn": 49.05,
-      "pctSearchingOut": 60.2
+      "inflow": 1201.328479121,
+      "outflow": 1423.584402395,
+      "netFlow": -222.255923273,
+      "pctSearchingIn": 52.67,
+      "pctSearchingOut": 56.88
     },
     "Arizona": {
-      "inflow": 29294.262204501,
-      "outflow": 17365.601896116,
-      "netFlow": 11928.660308386,
-      "pctSearchingIn": 32.49,
-      "pctSearchingOut": 22.2
+      "inflow": 25138.482398783,
+      "outflow": 17761.347203182,
+      "netFlow": 7377.135195602,
+      "pctSearchingIn": 30.21,
+      "pctSearchingOut": 23.42
     },
     "Arkansas": {
-      "inflow": 4271.372696582,
-      "outflow": 1670.939589778,
-      "netFlow": 2600.433106803,
-      "pctSearchingIn": 53.05,
-      "pctSearchingOut": 30.65
+      "inflow": 4382.043615643,
+      "outflow": 1674.386855065,
+      "netFlow": 2707.656760578,
+      "pctSearchingIn": 52.06,
+      "pctSearchingOut": 29.32
     },
     "California": {
-      "inflow": 49985.557851994,
-      "outflow": 106533.345469462,
-      "netFlow": -56547.787617468,
-      "pctSearchingIn": 4.83,
-      "pctSearchingOut": 9.77
+      "inflow": 47592.609248373,
+      "outflow": 103691.611766768,
+      "netFlow": -56099.002518395,
+      "pctSearchingIn": 4.57,
+      "pctSearchingOut": 9.44
     },
     "Colorado": {
-      "inflow": 13461.066672508,
-      "outflow": 16353.646932865,
-      "netFlow": -2892.580260358,
-      "pctSearchingIn": 16.8,
-      "pctSearchingOut": 19.7
+      "inflow": 12895.203953299,
+      "outflow": 16224.455753646,
+      "netFlow": -3329.251800347,
+      "pctSearchingIn": 16.37,
+      "pctSearchingOut": 19.76
     },
     "Columbia": {
-      "inflow": 5000.869699858,
-      "outflow": 8196.641202033,
-      "netFlow": -3195.771502175,
-      "pctSearchingIn": 48.91,
-      "pctSearchingOut": 61.08
+      "inflow": 4169.206936594,
+      "outflow": 7554.557538066,
+      "netFlow": -3385.350601472,
+      "pctSearchingIn": 47.04,
+      "pctSearchingOut": 61.68
     },
     "Connecticut": {
-      "inflow": 5941.170610696,
-      "outflow": 6147.631366255,
-      "netFlow": -206.460755559,
-      "pctSearchingIn": 25.58,
-      "pctSearchingOut": 26.24
+      "inflow": 5743.509753083,
+      "outflow": 5689.723510101,
+      "netFlow": 53.786242982,
+      "pctSearchingIn": 24.92,
+      "pctSearchingOut": 24.75
     },
     "Delaware": {
-      "inflow": 4759.557076494,
-      "outflow": 1572.81863929,
-      "netFlow": 3186.738437204,
-      "pctSearchingIn": 64.85,
-      "pctSearchingOut": 37.87
+      "inflow": 4879.696143613,
+      "outflow": 1619.291998208,
+      "netFlow": 3260.404145405,
+      "pctSearchingIn": 66.26,
+      "pctSearchingOut": 39.46
     },
     "Florida": {
-      "inflow": 71717.794652091,
-      "outflow": 32796.083461503,
-      "netFlow": 38921.711190588,
-      "pctSearchingIn": 28.36,
-      "pctSearchingOut": 15.33
+      "inflow": 66721.354561341,
+      "outflow": 32294.957073406,
+      "netFlow": 34426.397487935,
+      "pctSearchingIn": 27.12,
+      "pctSearchingOut": 15.26
     },
     "Georgia": {
-      "inflow": 17438.01440777,
-      "outflow": 15758.180522821,
-      "netFlow": 1679.833884949,
-      "pctSearchingIn": 19.55,
-      "pctSearchingOut": 18.01
+      "inflow": 17682.127253232,
+      "outflow": 15901.145719049,
+      "netFlow": 1780.981534183,
+      "pctSearchingIn": 18.85,
+      "pctSearchingOut": 17.28
     },
     "Hawaii": {
-      "inflow": 9246.16113284,
-      "outflow": 6029.049493892,
-      "netFlow": 3217.111638948,
-      "pctSearchingIn": 32.62,
-      "pctSearchingOut": 23.99
+      "inflow": 8804.208740914,
+      "outflow": 5521.20378939,
+      "netFlow": 3283.004951524,
+      "pctSearchingIn": 32.82,
+      "pctSearchingOut": 23.45
     },
     "Idaho": {
-      "inflow": 11259.902924024,
-      "outflow": 2414.144514476,
-      "netFlow": 8845.758409548,
-      "pctSearchingIn": 72.24,
-      "pctSearchingOut": 35.81
+      "inflow": 11519.116209599,
+      "outflow": 2445.557983145,
+      "netFlow": 9073.558226454,
+      "pctSearchingIn": 72.85,
+      "pctSearchingOut": 36.3
     },
     "Illinois": {
-      "inflow": 18749.358432294,
-      "outflow": 41002.624411953,
-      "netFlow": -22253.265979659,
-      "pctSearchingIn": 6.48,
-      "pctSearchingOut": 13.17
+      "inflow": 17809.319490296,
+      "outflow": 39174.152968742,
+      "netFlow": -21364.833478446,
+      "pctSearchingIn": 6.21,
+      "pctSearchingOut": 12.72
     },
     "Indiana": {
-      "inflow": 8966.983983701,
-      "outflow": 6553.643139205,
-      "netFlow": 2413.340844496,
-      "pctSearchingIn": 30.98,
-      "pctSearchingOut": 24.7
+      "inflow": 9407.091874364,
+      "outflow": 6358.420561441,
+      "netFlow": 3048.671312923,
+      "pctSearchingIn": 31.44,
+      "pctSearchingOut": 23.66
     },
     "Iowa": {
-      "inflow": 2167.756076134,
-      "outflow": 2128.242290073,
-      "netFlow": 39.513786061,
-      "pctSearchingIn": 54.4,
-      "pctSearchingOut": 53.95
+      "inflow": 2231.372541567,
+      "outflow": 1907.133934217,
+      "netFlow": 324.238607351,
+      "pctSearchingIn": 54.77,
+      "pctSearchingOut": 50.86
     },
     "Kansas": {
-      "inflow": 2402.358726234,
-      "outflow": 3025.756965947,
-      "netFlow": -623.398239713,
-      "pctSearchingIn": 40.91,
-      "pctSearchingOut": 46.58
+      "inflow": 2406.786204997,
+      "outflow": 3071.17135326,
+      "netFlow": -664.385148263,
+      "pctSearchingIn": 40.47,
+      "pctSearchingOut": 46.46
     },
     "Kentucky": {
-      "inflow": 4377.213008611,
-      "outflow": 2835.54775688,
-      "netFlow": 1541.665251731,
-      "pctSearchingIn": 39.24,
-      "pctSearchingOut": 29.5
+      "inflow": 4663.279649602,
+      "outflow": 2981.65248682,
+      "netFlow": 1681.627162781,
+      "pctSearchingIn": 39.91,
+      "pctSearchingOut": 29.8
     },
     "Louisiana": {
-      "inflow": 5381.043709574,
-      "outflow": 3055.828562267,
-      "netFlow": 2325.215147308,
-      "pctSearchingIn": 28.52,
-      "pctSearchingOut": 18.47
+      "inflow": 5097.211548006,
+      "outflow": 2952.524387065,
+      "netFlow": 2144.687160942,
+      "pctSearchingIn": 32.89,
+      "pctSearchingOut": 22.11
     },
     "Maine": {
-      "inflow": 6686.736698752,
-      "outflow": 1774.930473691,
-      "netFlow": 4911.806225061,
-      "pctSearchingIn": 59.79,
-      "pctSearchingOut": 28.3
+      "inflow": 7890.602787115,
+      "outflow": 1739.830269047,
+      "netFlow": 6150.772518068,
+      "pctSearchingIn": 59.62,
+      "pctSearchingOut": 24.56
     },
     "Maryland": {
-      "inflow": 18040.452755156,
-      "outflow": 20351.450097935,
-      "netFlow": -2310.997342779,
-      "pctSearchingIn": 17.43,
-      "pctSearchingOut": 19.23
+      "inflow": 16845.877442682,
+      "outflow": 19520.490890769,
+      "netFlow": -2674.613448087,
+      "pctSearchingIn": 17.03,
+      "pctSearchingOut": 19.21
     },
     "Massachusetts": {
-      "inflow": 11077.714527297,
-      "outflow": 21807.619253266,
-      "netFlow": -10729.904725969,
-      "pctSearchingIn": 9.91,
-      "pctSearchingOut": 17.8
+      "inflow": 9888.375463939,
+      "outflow": 21738.551511351,
+      "netFlow": -11850.176047413,
+      "pctSearchingIn": 9.73,
+      "pctSearchingOut": 19.16
     },
     "Michigan": {
-      "inflow": 10785.988139696,
-      "outflow": 9849.117950756,
-      "netFlow": 936.87018894,
-      "pctSearchingIn": 17.3,
-      "pctSearchingOut": 16.04
+      "inflow": 11883.338032081,
+      "outflow": 9564.831136828,
+      "netFlow": 2318.506895253,
+      "pctSearchingIn": 16.85,
+      "pctSearchingOut": 14.03
     },
     "Minnesota": {
-      "inflow": 5054.192969135,
-      "outflow": 7447.925267138,
-      "netFlow": -2393.732298003,
-      "pctSearchingIn": 14.07,
-      "pctSearchingOut": 19.44
+      "inflow": 5282.391270992,
+      "outflow": 7500.307757741,
+      "netFlow": -2217.91648675,
+      "pctSearchingIn": 13.4,
+      "pctSearchingOut": 18.01
     },
     "Mississippi": {
-      "inflow": 2861.845166328,
-      "outflow": 1397.241860454,
-      "netFlow": 1464.603305873,
-      "pctSearchingIn": 63.53,
-      "pctSearchingOut": 45.96
+      "inflow": 2644.549854955,
+      "outflow": 1468.081445108,
+      "netFlow": 1176.468409846,
+      "pctSearchingIn": 59.91,
+      "pctSearchingOut": 45.34
     },
     "Missouri": {
-      "inflow": 7016.792615832,
-      "outflow": 5559.688133817,
-      "netFlow": 1457.104482016,
-      "pctSearchingIn": 29.1,
-      "pctSearchingOut": 24.54
+      "inflow": 7040.833082571,
+      "outflow": 5504.803416726,
+      "netFlow": 1536.029665846,
+      "pctSearchingIn": 28.33,
+      "pctSearchingOut": 23.61
     },
     "Montana": {
-      "inflow": 3530.311737258,
-      "outflow": 1288.20205936,
-      "netFlow": 2242.109677899,
-      "pctSearchingIn": 80.76,
-      "pctSearchingOut": 60.51
+      "inflow": 3886.120198494,
+      "outflow": 1186.922695048,
+      "netFlow": 2699.197503446,
+      "pctSearchingIn": 80.74,
+      "pctSearchingOut": 56.15
     },
     "Nebraska": {
-      "inflow": 1258.355599432,
-      "outflow": 1423.873470551,
-      "netFlow": -165.517871119,
-      "pctSearchingIn": 34.25,
-      "pctSearchingOut": 37.08
+      "inflow": 1189.528126937,
+      "outflow": 1427.212687986,
+      "netFlow": -237.684561049,
+      "pctSearchingIn": 31.58,
+      "pctSearchingOut": 35.64
     },
     "Nevada": {
-      "inflow": 18540.981973862,
-      "outflow": 9623.369439646,
-      "netFlow": 8917.612534216,
-      "pctSearchingIn": 41.86,
-      "pctSearchingOut": 27.21
+      "inflow": 17366.957500134,
+      "outflow": 10060.54270133,
+      "netFlow": 7306.414798805,
+      "pctSearchingIn": 42.08,
+      "pctSearchingOut": 29.62
     },
     "New Hampshire": {
-      "inflow": 7035.534550695,
-      "outflow": 2602.557677733,
-      "netFlow": 4432.976872963,
-      "pctSearchingIn": 60.26,
-      "pctSearchingOut": 35.94
+      "inflow": 7358.834129182,
+      "outflow": 2386.649830179,
+      "netFlow": 4972.184299002,
+      "pctSearchingIn": 61.37,
+      "pctSearchingOut": 34.01
     },
     "New Jersey": {
-      "inflow": 15815.723976327,
-      "outflow": 12570.593124875,
-      "netFlow": 3245.130851452,
-      "pctSearchingIn": 28.54,
-      "pctSearchingOut": 24.09
+      "inflow": 16009.671634362,
+      "outflow": 12249.892383178,
+      "netFlow": 3759.779251184,
+      "pctSearchingIn": 28.95,
+      "pctSearchingOut": 23.76
     },
     "New Mexico": {
-      "inflow": 3438.259092492,
-      "outflow": 2101.376304981,
-      "netFlow": 1336.882787511,
-      "pctSearchingIn": 53.18,
-      "pctSearchingOut": 40.98
+      "inflow": 3406.978746938,
+      "outflow": 2351.03157528,
+      "netFlow": 1055.947171659,
+      "pctSearchingIn": 50.96,
+      "pctSearchingOut": 41.76
     },
     "New York": {
-      "inflow": 15101.177661837,
-      "outflow": 44939.595490858,
-      "netFlow": -29838.417829021,
-      "pctSearchingIn": 12.2,
-      "pctSearchingOut": 29.25
+      "inflow": 15579.149685869,
+      "outflow": 43555.926524799,
+      "netFlow": -27976.776838931,
+      "pctSearchingIn": 12.53,
+      "pctSearchingOut": 28.6
     },
     "North Carolina": {
-      "inflow": 23361.21052151,
-      "outflow": 15947.517659461,
-      "netFlow": 7413.692862049,
-      "pctSearchingIn": 26.78,
-      "pctSearchingOut": 19.98
+      "inflow": 23286.161118311,
+      "outflow": 16946.831810258,
+      "netFlow": 6339.329308053,
+      "pctSearchingIn": 24.87,
+      "pctSearchingOut": 19.42
     },
     "North Dakota": {
-      "inflow": 380.407382349,
-      "outflow": 483.245875723,
-      "netFlow": -102.838493374,
-      "pctSearchingIn": 66.02,
-      "pctSearchingOut": 71.17
+      "inflow": 375.496781624,
+      "outflow": 457.686013215,
+      "netFlow": -82.189231592,
+      "pctSearchingIn": 59.34,
+      "pctSearchingOut": 64.01
     },
     "Ohio": {
-      "inflow": 9030.443395613,
-      "outflow": 11148.256967333,
-      "netFlow": -2117.81357172,
-      "pctSearchingIn": 14.27,
-      "pctSearchingOut": 17.04
+      "inflow": 9395.876982782,
+      "outflow": 10779.390076096,
+      "netFlow": -1383.513093314,
+      "pctSearchingIn": 14.39,
+      "pctSearchingOut": 16.16
     },
     "Oklahoma": {
-      "inflow": 4188.878188897,
-      "outflow": 3014.122352007,
-      "netFlow": 1174.755836891,
-      "pctSearchingIn": 32.38,
-      "pctSearchingOut": 25.63
+      "inflow": 4346.854467826,
+      "outflow": 3089.76868749,
+      "netFlow": 1257.085780336,
+      "pctSearchingIn": 30.37,
+      "pctSearchingOut": 23.66
     },
     "Oregon": {
-      "inflow": 19820.950453222,
-      "outflow": 16106.396217477,
-      "netFlow": 3714.554235745,
-      "pctSearchingIn": 20.66,
-      "pctSearchingOut": 17.47
+      "inflow": 20247.434541502,
+      "outflow": 16023.625117354,
+      "netFlow": 4223.809424148,
+      "pctSearchingIn": 21.0,
+      "pctSearchingOut": 17.38
     },
     "Pennsylvania": {
-      "inflow": 17711.594367826,
-      "outflow": 18592.557393446,
-      "netFlow": -880.96302562,
-      "pctSearchingIn": 17.81,
-      "pctSearchingOut": 18.54
+      "inflow": 17869.32594296,
+      "outflow": 18403.822371659,
+      "netFlow": -534.496428699,
+      "pctSearchingIn": 18.01,
+      "pctSearchingOut": 18.45
     },
     "Rhode Island": {
-      "inflow": 2548.905887015,
-      "outflow": 1707.626862192,
-      "netFlow": 841.279024823,
-      "pctSearchingIn": 50.93,
-      "pctSearchingOut": 41.02
+      "inflow": 2663.172789201,
+      "outflow": 1587.98087896,
+      "netFlow": 1075.19191024,
+      "pctSearchingIn": 51.28,
+      "pctSearchingOut": 38.56
     },
     "South Carolina": {
-      "inflow": 18235.78231517,
-      "outflow": 4471.943398817,
-      "netFlow": 13763.838916353,
-      "pctSearchingIn": 64.73,
-      "pctSearchingOut": 31.04
+      "inflow": 18135.322124593,
+      "outflow": 4594.524104506,
+      "netFlow": 13540.798020087,
+      "pctSearchingIn": 64.55,
+      "pctSearchingOut": 31.56
     },
     "South Dakota": {
-      "inflow": 721.376089189,
-      "outflow": 545.593471617,
-      "netFlow": 175.782617572,
-      "pctSearchingIn": 67.18,
-      "pctSearchingOut": 60.76
+      "inflow": 831.540930924,
+      "outflow": 511.993006306,
+      "netFlow": 319.547924618,
+      "pctSearchingIn": 67.03,
+      "pctSearchingOut": 55.59
     },
     "Tennessee": {
-      "inflow": 18982.934887626,
-      "outflow": 9111.019710818,
-      "netFlow": 9871.915176808,
-      "pctSearchingIn": 33.81,
-      "pctSearchingOut": 19.69
+      "inflow": 19897.400601633,
+      "outflow": 9247.787543929,
+      "netFlow": 10649.613057704,
+      "pctSearchingIn": 33.94,
+      "pctSearchingOut": 19.27
     },
     "Texas": {
-      "inflow": 40242.352989088,
-      "outflow": 33936.708228557,
-      "netFlow": 6305.644760531,
-      "pctSearchingIn": 16.32,
-      "pctSearchingOut": 14.12
+      "inflow": 36824.854005771,
+      "outflow": 34402.815062719,
+      "netFlow": 2422.038943053,
+      "pctSearchingIn": 15.13,
+      "pctSearchingOut": 14.28
     },
     "Utah": {
-      "inflow": 5170.621999173,
-      "outflow": 4742.241989263,
-      "netFlow": 428.38000991,
-      "pctSearchingIn": 27.05,
-      "pctSearchingOut": 25.38
+      "inflow": 4960.432152749,
+      "outflow": 4954.408112332,
+      "netFlow": 6.024040416,
+      "pctSearchingIn": 25.8,
+      "pctSearchingOut": 25.78
     },
     "Vermont": {
-      "inflow": 2044.1387657,
-      "outflow": 940.100579392,
-      "netFlow": 1104.038186308,
-      "pctSearchingIn": 59.91,
-      "pctSearchingOut": 40.73
+      "inflow": 2370.146093778,
+      "outflow": 927.668368655,
+      "netFlow": 1442.477725123,
+      "pctSearchingIn": 64.31,
+      "pctSearchingOut": 41.36
     },
     "Virginia": {
-      "inflow": 19311.67585259,
-      "outflow": 26517.062113193,
-      "netFlow": -7205.386260603,
-      "pctSearchingIn": 20.82,
-      "pctSearchingOut": 26.52
+      "inflow": 17840.05491232,
+      "outflow": 25661.360104028,
+      "netFlow": -7821.305191708,
+      "pctSearchingIn": 19.79,
+      "pctSearchingOut": 26.19
     },
     "Washington": {
-      "inflow": 32714.844863827,
-      "outflow": 49805.924504076,
-      "netFlow": -17091.079640248,
-      "pctSearchingIn": 8.99,
-      "pctSearchingOut": 13.07
+      "inflow": 33962.684919263,
+      "outflow": 45060.33395692,
+      "netFlow": -11097.649037657,
+      "pctSearchingIn": 9.09,
+      "pctSearchingOut": 11.71
     },
     "West Virginia": {
-      "inflow": 2718.063576275,
-      "outflow": 1287.920861756,
-      "netFlow": 1430.142714519,
-      "pctSearchingIn": 75.9,
-      "pctSearchingOut": 59.88
+      "inflow": 2758.973299285,
+      "outflow": 1221.734578751,
+      "netFlow": 1537.238720534,
+      "pctSearchingIn": 74.5,
+      "pctSearchingOut": 56.41
     },
     "Wisconsin": {
-      "inflow": 9713.873209781,
-      "outflow": 5030.808379287,
-      "netFlow": 4683.064830494,
-      "pctSearchingIn": 33.69,
-      "pctSearchingOut": 20.83
+      "inflow": 10541.116839088,
+      "outflow": 5029.095000984,
+      "netFlow": 5512.021838104,
+      "pctSearchingIn": 33.3,
+      "pctSearchingOut": 19.24
     },
     "Wyoming": {
-      "inflow": 1081.667978672,
-      "outflow": 605.855298503,
-      "netFlow": 475.81268017,
-      "pctSearchingIn": 86.27,
-      "pctSearchingOut": 77.87
+      "inflow": 1233.460342228,
+      "outflow": 594.920389171,
+      "netFlow": 638.539953057,
+      "pctSearchingIn": 85.98,
+      "pctSearchingOut": 74.74
     }
   }
 }

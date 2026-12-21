@@ -1,6 +1,6 @@
 {
-  "period": "2026-04-01",
-  "fetchedAt": "2026-09-23T17:47:08",
+  "period": "2026-07-01",
+  "fetchedAt": "2026-12-21T21:34:45",
   "source": "Redfin U.S. Migration Patterns (quarterly, rolling 3-month window)",
   "sourceUrls": {
     "state": "https://redfin-public-data.s3.us-west-2.amazonaws.com/redfin_data_center/migration_traffic/aggregated/all_states.csv",
@@ -9,704 +9,704 @@
   "unit": "searches (inflow/outflow), rolling 3-month",
   "data": {
     "Albany, NY": {
-      "inflow": 1604.161078374,
-      "outflow": 1134.057693593,
-      "netFlow": 470.103384781,
-      "pctSearchingIn": 40.46,
-      "pctSearchingOut": 32.45
+      "inflow": 1915.982400669,
+      "outflow": 1265.814479955,
+      "netFlow": 650.167920714,
+      "pctSearchingIn": 39.44,
+      "pctSearchingOut": 30.08
     },
     "Albuquerque, NM": {
-      "inflow": 1889.249994574,
-      "outflow": 1253.934302926,
-      "netFlow": 635.315691648,
-      "pctSearchingIn": 44.88,
-      "pctSearchingOut": 35.08
+      "inflow": 1879.782131808,
+      "outflow": 1393.186738143,
+      "netFlow": 486.595393666,
+      "pctSearchingIn": 42.77,
+      "pctSearchingOut": 35.65
     },
     "Allentown, PA": {
-      "inflow": 1582.764164955,
-      "outflow": 682.695475904,
-      "netFlow": 900.068689051,
-      "pctSearchingIn": 59.64,
-      "pctSearchingOut": 38.92
+      "inflow": 1760.977702389,
+      "outflow": 647.57341945,
+      "netFlow": 1113.404282938,
+      "pctSearchingIn": 60.71,
+      "pctSearchingOut": 36.24
     },
     "Atlanta, GA": {
-      "inflow": 10971.759666096,
-      "outflow": 12047.631245633,
-      "netFlow": -1075.871579537,
-      "pctSearchingIn": 15.52,
-      "pctSearchingOut": 16.79
+      "inflow": 10878.343435446,
+      "outflow": 12010.818208272,
+      "netFlow": -1132.474772826,
+      "pctSearchingIn": 14.75,
+      "pctSearchingOut": 16.04
     },
     "Augusta, GA": {
-      "inflow": 987.661558611,
-      "outflow": 248.090813432,
-      "netFlow": 739.570745179,
-      "pctSearchingIn": 80.52,
-      "pctSearchingOut": 50.94
+      "inflow": 964.325550492,
+      "outflow": 228.029825936,
+      "netFlow": 736.295724556,
+      "pctSearchingIn": 76.21,
+      "pctSearchingOut": 43.11
     },
     "Austin, TX": {
-      "inflow": 7017.525191515,
-      "outflow": 7244.327462748,
-      "netFlow": -226.802271232,
-      "pctSearchingIn": 25.32,
-      "pctSearchingOut": 25.93
+      "inflow": 6233.726503654,
+      "outflow": 7177.305488873,
+      "netFlow": -943.57898522,
+      "pctSearchingIn": 24.08,
+      "pctSearchingOut": 26.75
     },
     "Bakersfield, CA": {
-      "inflow": 2821.893267271,
-      "outflow": 1149.674984329,
-      "netFlow": 1672.218282943,
-      "pctSearchingIn": 72.22,
-      "pctSearchingOut": 51.44
+      "inflow": 2817.382441005,
+      "outflow": 1171.219203597,
+      "netFlow": 1646.163237407,
+      "pctSearchingIn": 72.84,
+      "pctSearchingOut": 52.71
     },
     "Baton Rouge, LA": {
-      "inflow": 984.376797127,
-      "outflow": 439.269229722,
-      "netFlow": 545.107567406,
-      "pctSearchingIn": 44.04,
-      "pctSearchingOut": 25.99
+      "inflow": 840.646812459,
+      "outflow": 437.299854878,
+      "netFlow": 403.346957581,
+      "pctSearchingIn": 44.21,
+      "pctSearchingOut": 29.19
     },
     "Birmingham, AL": {
-      "inflow": 1454.045330557,
-      "outflow": 1204.317754504,
-      "netFlow": 249.727576053,
-      "pctSearchingIn": 28.64,
-      "pctSearchingOut": 24.95
+      "inflow": 1331.240862302,
+      "outflow": 1179.429007449,
+      "netFlow": 151.811854852,
+      "pctSearchingIn": 27.37,
+      "pctSearchingOut": 25.03
     },
     "Boise City, ID": {
-      "inflow": 4170.357760965,
-      "outflow": 1144.752152679,
-      "netFlow": 3025.605608286,
-      "pctSearchingIn": 59.67,
-      "pctSearchingOut": 28.89
+      "inflow": 3788.968607341,
+      "outflow": 1147.097547591,
+      "netFlow": 2641.87105975,
+      "pctSearchingIn": 59.42,
+      "pctSearchingOut": 30.71
     },
     "Boston, MA": {
-      "inflow": 10809.568036514,
-      "outflow": 18420.392386162,
-      "netFlow": -7610.824349648,
+      "inflow": 10122.108751286,
+      "outflow": 18114.100513684,
+      "netFlow": -7991.991762397,
       "pctSearchingIn": 7.48,
-      "pctSearchingOut": 12.11
+      "pctSearchingOut": 12.65
     },
     "Buffalo, NY": {
-      "inflow": 1154.3698434,
-      "outflow": 1222.34929531,
-      "netFlow": -67.979451911,
-      "pctSearchingIn": 29.05,
-      "pctSearchingOut": 30.24
+      "inflow": 1143.630081609,
+      "outflow": 1231.610973379,
+      "netFlow": -87.98089177,
+      "pctSearchingIn": 27.51,
+      "pctSearchingOut": 29.01
     },
     "Cape Coral, FL": {
-      "inflow": 6788.463696986,
-      "outflow": 2012.878059241,
-      "netFlow": 4775.585637745,
-      "pctSearchingIn": 72.72,
-      "pctSearchingOut": 44.15
+      "inflow": 6062.942154324,
+      "outflow": 1711.722742991,
+      "netFlow": 4351.219411332,
+      "pctSearchingIn": 73.59,
+      "pctSearchingOut": 44.03
     },
     "Charleston, SC": {
-      "inflow": 2838.708259749,
-      "outflow": 1158.059492357,
-      "netFlow": 1680.648767392,
-      "pctSearchingIn": 56.2,
-      "pctSearchingOut": 34.36
+      "inflow": 2604.006233657,
+      "outflow": 1147.850782343,
+      "netFlow": 1456.155451315,
+      "pctSearchingIn": 55.5,
+      "pctSearchingOut": 35.47
     },
     "Charleston, WV": {
-      "inflow": 351.177319424,
-      "outflow": 409.696070639,
-      "netFlow": -58.518751215,
-      "pctSearchingIn": 61.34,
-      "pctSearchingOut": 64.93
+      "inflow": 401.283319583,
+      "outflow": 403.388052344,
+      "netFlow": -2.104732762,
+      "pctSearchingIn": 61.56,
+      "pctSearchingOut": 61.68
     },
     "Charlotte, NC": {
-      "inflow": 5361.718738241,
-      "outflow": 6467.878378591,
-      "netFlow": -1106.15964035,
-      "pctSearchingIn": 28.8,
-      "pctSearchingOut": 32.79
+      "inflow": 5095.876870979,
+      "outflow": 7484.419263154,
+      "netFlow": -2388.542392175,
+      "pctSearchingIn": 25.03,
+      "pctSearchingOut": 32.91
     },
     "Chattanooga, TN": {
-      "inflow": 1863.899970001,
-      "outflow": 620.443184291,
-      "netFlow": 1243.456785711,
-      "pctSearchingIn": 59.5,
-      "pctSearchingOut": 32.85
+      "inflow": 1880.178375469,
+      "outflow": 615.825811004,
+      "netFlow": 1264.352564465,
+      "pctSearchingIn": 59.87,
+      "pctSearchingOut": 32.83
     },
     "Chicago, IL": {
-      "inflow": 14496.283460439,
-      "outflow": 32786.234006348,
-      "netFlow": -18289.950545909,
-      "pctSearchingIn": 4.97,
-      "pctSearchingOut": 10.59
+      "inflow": 13773.454683501,
+      "outflow": 30416.149511034,
+      "netFlow": -16642.694827533,
+      "pctSearchingIn": 4.75,
+      "pctSearchingOut": 9.92
     },
     "Cincinnati, OH": {
-      "inflow": 2334.94183248,
-      "outflow": 1715.467615899,
-      "netFlow": 619.47421658,
-      "pctSearchingIn": 27.03,
-      "pctSearchingOut": 21.39
+      "inflow": 2148.158805254,
+      "outflow": 1561.664497441,
+      "netFlow": 586.494307812,
+      "pctSearchingIn": 25.55,
+      "pctSearchingOut": 19.97
     },
     "Cleveland, OH": {
-      "inflow": 2824.084161996,
-      "outflow": 3215.747939126,
-      "netFlow": -391.66377713,
-      "pctSearchingIn": 18.33,
-      "pctSearchingOut": 20.36
+      "inflow": 2937.071557402,
+      "outflow": 3318.146010615,
+      "netFlow": -381.074453213,
+      "pctSearchingIn": 16.64,
+      "pctSearchingOut": 18.4
     },
     "Colorado Springs, CO": {
-      "inflow": 2623.940947878,
-      "outflow": 1178.292118072,
-      "netFlow": 1445.648829806,
-      "pctSearchingIn": 61.13,
-      "pctSearchingOut": 41.39
+      "inflow": 2595.07861532,
+      "outflow": 1146.763196928,
+      "netFlow": 1448.315418392,
+      "pctSearchingIn": 62.18,
+      "pctSearchingOut": 42.08
     },
     "Columbia, SC": {
-      "inflow": 1911.319646601,
-      "outflow": 691.570485607,
-      "netFlow": 1219.749160994,
-      "pctSearchingIn": 66.46,
-      "pctSearchingOut": 41.76
+      "inflow": 1924.930308302,
+      "outflow": 657.233572196,
+      "netFlow": 1267.696736106,
+      "pctSearchingIn": 65.46,
+      "pctSearchingOut": 39.28
     },
     "Columbus, OH": {
-      "inflow": 2272.593244494,
-      "outflow": 3004.038740516,
-      "netFlow": -731.445496022,
-      "pctSearchingIn": 19.92,
-      "pctSearchingOut": 24.75
+      "inflow": 2154.548959475,
+      "outflow": 2890.083624493,
+      "netFlow": -735.534665018,
+      "pctSearchingIn": 19.87,
+      "pctSearchingOut": 24.96
     },
     "Dallas, TX": {
-      "inflow": 13803.786585227,
-      "outflow": 14642.802931754,
-      "netFlow": -839.016346527,
-      "pctSearchingIn": 16.79,
-      "pctSearchingOut": 17.63
+      "inflow": 13037.359387188,
+      "outflow": 14135.421909384,
+      "netFlow": -1098.062522196,
+      "pctSearchingIn": 16.09,
+      "pctSearchingOut": 17.21
     },
     "Dayton, OH": {
-      "inflow": 1117.329856897,
-      "outflow": 632.917521628,
-      "netFlow": 484.412335269,
-      "pctSearchingIn": 45.97,
-      "pctSearchingOut": 32.52
+      "inflow": 1156.602232248,
+      "outflow": 605.388762844,
+      "netFlow": 551.213469404,
+      "pctSearchingIn": 44.11,
+      "pctSearchingOut": 29.23
     },
     "Denver, CO": {
-      "inflow": 7016.270525856,
-      "outflow": 12832.394627759,
-      "netFlow": -5816.124101903,
-      "pctSearchingIn": 13.87,
-      "pctSearchingOut": 22.75
+      "inflow": 6320.893803371,
+      "outflow": 12990.816375805,
+      "netFlow": -6669.922572434,
+      "pctSearchingIn": 12.82,
+      "pctSearchingOut": 23.2
     },
     "Des Moines, IA": {
-      "inflow": 772.369608187,
-      "outflow": 596.39954878,
-      "netFlow": 175.970059408,
-      "pctSearchingIn": 47.83,
-      "pctSearchingOut": 41.45
+      "inflow": 719.06580692,
+      "outflow": 529.040893866,
+      "netFlow": 190.024913053,
+      "pctSearchingIn": 46.09,
+      "pctSearchingOut": 38.62
     },
     "Detroit, MI": {
-      "inflow": 4496.496642088,
-      "outflow": 6034.758875179,
-      "netFlow": -1538.262233091,
-      "pctSearchingIn": 14.44,
-      "pctSearchingOut": 18.47
+      "inflow": 4584.896338458,
+      "outflow": 6003.047194006,
+      "netFlow": -1418.150855549,
+      "pctSearchingIn": 13.44,
+      "pctSearchingOut": 16.89
     },
     "El Paso, TX": {
-      "inflow": 1382.08281429,
-      "outflow": 636.334200235,
-      "netFlow": 745.748614055,
-      "pctSearchingIn": 46.89,
-      "pctSearchingOut": 28.9
+      "inflow": 1181.925139238,
+      "outflow": 613.131512304,
+      "netFlow": 568.793626934,
+      "pctSearchingIn": 41.69,
+      "pctSearchingOut": 27.06
     },
     "Fayetteville, AR": {
-      "inflow": 947.758713993,
-      "outflow": 342.082260205,
-      "netFlow": 605.676453788,
-      "pctSearchingIn": 59.88,
-      "pctSearchingOut": 35.01
+      "inflow": 883.757960708,
+      "outflow": 327.008437554,
+      "netFlow": 556.749523154,
+      "pctSearchingIn": 57.66,
+      "pctSearchingOut": 33.5
     },
     "Fayetteville, NC": {
-      "inflow": 1306.587038602,
-      "outflow": 635.71546276,
-      "netFlow": 670.871575841,
-      "pctSearchingIn": 70.18,
-      "pctSearchingOut": 53.38
+      "inflow": 1313.866408934,
+      "outflow": 581.55869255,
+      "netFlow": 732.307716384,
+      "pctSearchingIn": 68.14,
+      "pctSearchingOut": 48.63
     },
     "Fort Wayne, IN": {
-      "inflow": 422.170825615,
-      "outflow": 373.742429885,
-      "netFlow": 48.42839573,
-      "pctSearchingIn": 55.66,
-      "pctSearchingOut": 52.64
+      "inflow": 441.219863921,
+      "outflow": 366.131222166,
+      "netFlow": 75.088641755,
+      "pctSearchingIn": 56.71,
+      "pctSearchingOut": 52.08
     },
     "Fresno, CA": {
-      "inflow": 1760.561448813,
-      "outflow": 1331.298164389,
-      "netFlow": 429.263284424,
-      "pctSearchingIn": 42.19,
-      "pctSearchingOut": 35.56
+      "inflow": 1751.972576316,
+      "outflow": 1184.845288851,
+      "netFlow": 567.127287465,
+      "pctSearchingIn": 44.0,
+      "pctSearchingOut": 34.7
     },
     "Grand Rapids, MI": {
-      "inflow": 1741.450999823,
-      "outflow": 1023.324630088,
-      "netFlow": 718.126369735,
-      "pctSearchingIn": 41.93,
-      "pctSearchingOut": 29.79
+      "inflow": 1805.017249695,
+      "outflow": 1125.213494841,
+      "netFlow": 679.803754854,
+      "pctSearchingIn": 37.55,
+      "pctSearchingOut": 27.26
     },
     "Greensboro, NC": {
-      "inflow": 2928.155071911,
-      "outflow": 1257.729319476,
-      "netFlow": 1670.425752435,
-      "pctSearchingIn": 47.69,
-      "pctSearchingOut": 28.14
+      "inflow": 2971.875666787,
+      "outflow": 1268.352385381,
+      "netFlow": 1703.523281407,
+      "pctSearchingIn": 48.92,
+      "pctSearchingOut": 29.02
     },
     "Greenville, SC": {
-      "inflow": 3269.75857437,
-      "outflow": 876.034339054,
-      "netFlow": 2393.724235316,
-      "pctSearchingIn": 58.12,
+      "inflow": 3462.330835002,
+      "outflow": 935.815463921,
+      "netFlow": 2526.515371081,
+      "pctSearchingIn": 57.91,
       "pctSearchingOut": 27.11
     },
     "Harrisburg, PA": {
-      "inflow": 2204.343601634,
-      "outflow": 1077.128913258,
-      "netFlow": 1127.214688376,
-      "pctSearchingIn": 58.7,
-      "pctSearchingOut": 40.99
+      "inflow": 2312.042128379,
+      "outflow": 1040.798821614,
+      "netFlow": 1271.243306766,
+      "pctSearchingIn": 58.68,
+      "pctSearchingOut": 39.0
     },
     "Hartford, CT": {
-      "inflow": 2237.28432712,
-      "outflow": 1098.327587131,
-      "netFlow": 1138.956739989,
-      "pctSearchingIn": 50.71,
-      "pctSearchingOut": 33.56
-    },
-    "Honolulu, HI": {
-      "inflow": 3991.555029621,
-      "outflow": 3882.297148648,
-      "netFlow": 109.257880973,
-      "pctSearchingIn": 27.64,
-      "pctSearchingOut": 27.09
-    },
-    "Houston, TX": {
-      "inflow": 9571.332172239,
-      "outflow": 9314.970224439,
-      "netFlow": 256.3619478,
-      "pctSearchingIn": 21.39,
-      "pctSearchingOut": 20.94
-    },
-    "Huntsville, AL": {
-      "inflow": 1240.978292867,
-      "outflow": 538.373483753,
-      "netFlow": 702.604809113,
-      "pctSearchingIn": 59.99,
-      "pctSearchingOut": 39.41
-    },
-    "Indianapolis, IN": {
-      "inflow": 2971.201711809,
-      "outflow": 3003.25204028,
-      "netFlow": -32.050328471,
-      "pctSearchingIn": 20.2,
-      "pctSearchingOut": 20.38
-    },
-    "Jackson, MS": {
-      "inflow": 453.919507804,
-      "outflow": 353.414441451,
-      "netFlow": 100.505066354,
-      "pctSearchingIn": 46.58,
-      "pctSearchingOut": 40.44
-    },
-    "Jacksonville, FL": {
-      "inflow": 5148.686136475,
-      "outflow": 2529.136013816,
-      "netFlow": 2619.550122659,
-      "pctSearchingIn": 44.47,
-      "pctSearchingOut": 28.23
-    },
-    "Kansas City, MO": {
-      "inflow": 2338.445297809,
-      "outflow": 2554.491051348,
-      "netFlow": -216.04575354,
-      "pctSearchingIn": 20.21,
-      "pctSearchingOut": 21.67
-    },
-    "Knoxville, TN": {
-      "inflow": 3765.724637293,
-      "outflow": 802.521278772,
-      "netFlow": 2963.203358521,
-      "pctSearchingIn": 64.15,
-      "pctSearchingOut": 27.61
-    },
-    "Lafayette, LA": {
-      "inflow": 346.705427511,
-      "outflow": 292.158219,
-      "netFlow": 54.547208511,
-      "pctSearchingIn": 38.71,
-      "pctSearchingOut": 34.74
-    },
-    "Lancaster, PA": {
-      "inflow": 774.547840501,
-      "outflow": 398.547432889,
-      "netFlow": 376.000407611,
-      "pctSearchingIn": 59.44,
-      "pctSearchingOut": 42.99
-    },
-    "Las Vegas, NV": {
-      "inflow": 12780.628847767,
-      "outflow": 3199.232380452,
-      "netFlow": 9581.396467315,
-      "pctSearchingIn": 55.53,
-      "pctSearchingOut": 23.81
-    },
-    "Lexington, KY": {
-      "inflow": 694.325002309,
-      "outflow": 546.992899256,
-      "netFlow": 147.332103053,
-      "pctSearchingIn": 44.5,
-      "pctSearchingOut": 38.71
-    },
-    "Little Rock, AR": {
-      "inflow": 1017.407024423,
-      "outflow": 556.295101101,
-      "netFlow": 461.111923322,
-      "pctSearchingIn": 44.39,
-      "pctSearchingOut": 30.38
-    },
-    "Los Angeles, CA": {
-      "inflow": 31939.164866552,
-      "outflow": 60591.186363688,
-      "netFlow": -28652.021497136,
-      "pctSearchingIn": 7.9,
-      "pctSearchingOut": 13.99
-    },
-    "Louisville, KY": {
-      "inflow": 1207.30385711,
-      "outflow": 1335.201896787,
-      "netFlow": -127.898039677,
-      "pctSearchingIn": 23.52,
-      "pctSearchingOut": 25.38
-    },
-    "Madison, WI": {
-      "inflow": 1225.594534264,
-      "outflow": 907.787864087,
-      "netFlow": 317.806670177,
-      "pctSearchingIn": 37.52,
+      "inflow": 2115.73297412,
+      "outflow": 952.931016647,
+      "netFlow": 1162.801957473,
+      "pctSearchingIn": 49.68,
       "pctSearchingOut": 30.78
     },
+    "Honolulu, HI": {
+      "inflow": 3606.219447209,
+      "outflow": 3658.04037724,
+      "netFlow": -51.820930032,
+      "pctSearchingIn": 26.36,
+      "pctSearchingOut": 26.64
+    },
+    "Houston, TX": {
+      "inflow": 8590.440418228,
+      "outflow": 9224.06828827,
+      "netFlow": -633.627870042,
+      "pctSearchingIn": 19.19,
+      "pctSearchingOut": 20.32
+    },
+    "Huntsville, AL": {
+      "inflow": 1193.944587482,
+      "outflow": 535.313238157,
+      "netFlow": 658.631349325,
+      "pctSearchingIn": 59.23,
+      "pctSearchingOut": 39.45
+    },
+    "Indianapolis, IN": {
+      "inflow": 2818.441413721,
+      "outflow": 3067.875074537,
+      "netFlow": -249.433660815,
+      "pctSearchingIn": 18.85,
+      "pctSearchingOut": 20.18
+    },
+    "Jackson, MS": {
+      "inflow": 464.773032861,
+      "outflow": 367.505790018,
+      "netFlow": 97.267242843,
+      "pctSearchingIn": 47.08,
+      "pctSearchingOut": 41.29
+    },
+    "Jacksonville, FL": {
+      "inflow": 4893.489158124,
+      "outflow": 2526.221942048,
+      "netFlow": 2367.267216076,
+      "pctSearchingIn": 43.59,
+      "pctSearchingOut": 28.51
+    },
+    "Kansas City, MO": {
+      "inflow": 2207.199481636,
+      "outflow": 2479.159871765,
+      "netFlow": -271.960390129,
+      "pctSearchingIn": 19.24,
+      "pctSearchingOut": 21.11
+    },
+    "Knoxville, TN": {
+      "inflow": 4134.872806366,
+      "outflow": 885.024318233,
+      "netFlow": 3249.848488133,
+      "pctSearchingIn": 62.33,
+      "pctSearchingOut": 26.15
+    },
+    "Lafayette, LA": {
+      "inflow": 393.469801798,
+      "outflow": 257.835590724,
+      "netFlow": 135.634211073,
+      "pctSearchingIn": 41.57,
+      "pctSearchingOut": 31.79
+    },
+    "Lancaster, PA": {
+      "inflow": 815.161215486,
+      "outflow": 433.829571599,
+      "netFlow": 381.331643887,
+      "pctSearchingIn": 62.21,
+      "pctSearchingOut": 46.7
+    },
+    "Las Vegas, NV": {
+      "inflow": 12776.829119315,
+      "outflow": 284.74886314,
+      "netFlow": 12492.080256175,
+      "pctSearchingIn": 97.64,
+      "pctSearchingOut": 48.02
+    },
+    "Lexington, KY": {
+      "inflow": 677.855501219,
+      "outflow": 616.133376026,
+      "netFlow": 61.722125193,
+      "pctSearchingIn": 40.02,
+      "pctSearchingOut": 37.75
+    },
+    "Little Rock, AR": {
+      "inflow": 1020.776569122,
+      "outflow": 549.209333061,
+      "netFlow": 471.567236061,
+      "pctSearchingIn": 44.47,
+      "pctSearchingOut": 30.11
+    },
+    "Los Angeles, CA": {
+      "inflow": 29932.967799286,
+      "outflow": 59418.144679144,
+      "netFlow": -29485.176879858,
+      "pctSearchingIn": 7.28,
+      "pctSearchingOut": 13.49
+    },
+    "Louisville, KY": {
+      "inflow": 1151.468318868,
+      "outflow": 1310.988094783,
+      "netFlow": -159.519775915,
+      "pctSearchingIn": 21.69,
+      "pctSearchingOut": 23.98
+    },
+    "Madison, WI": {
+      "inflow": 1300.999841111,
+      "outflow": 799.282471241,
+      "netFlow": 501.717369869,
+      "pctSearchingIn": 39.58,
+      "pctSearchingOut": 28.7
+    },
     "McAllen, TX": {
-      "inflow": 517.501729269,
-      "outflow": 332.178681914,
-      "netFlow": 185.323047355,
-      "pctSearchingIn": 52.68,
-      "pctSearchingOut": 41.68
+      "inflow": 523.566599047,
+      "outflow": 286.918348984,
+      "netFlow": 236.648250063,
+      "pctSearchingIn": 55.72,
+      "pctSearchingOut": 40.81
     },
     "Memphis, TN": {
-      "inflow": 1411.919128461,
-      "outflow": 1120.34311996,
-      "netFlow": 291.576008501,
-      "pctSearchingIn": 25.42,
-      "pctSearchingOut": 21.29
+      "inflow": 1389.047288396,
+      "outflow": 1099.880815571,
+      "netFlow": 289.166472824,
+      "pctSearchingIn": 25.22,
+      "pctSearchingOut": 21.07
     },
     "Miami, FL": {
-      "inflow": 16826.943418183,
-      "outflow": 11587.977705616,
-      "netFlow": 5238.965712567,
-      "pctSearchingIn": 30.53,
-      "pctSearchingOut": 23.24
+      "inflow": 15112.69673803,
+      "outflow": 10710.437854201,
+      "netFlow": 4402.258883829,
+      "pctSearchingIn": 28.66,
+      "pctSearchingOut": 22.16
     },
     "Milwaukee, WI": {
-      "inflow": 3419.94300196,
-      "outflow": 2322.604504404,
-      "netFlow": 1097.338497556,
-      "pctSearchingIn": 30.44,
-      "pctSearchingOut": 22.91
+      "inflow": 3382.936703653,
+      "outflow": 2333.302270214,
+      "netFlow": 1049.634433439,
+      "pctSearchingIn": 29.96,
+      "pctSearchingOut": 22.79
     },
     "Minneapolis, MN": {
-      "inflow": 3563.614225909,
-      "outflow": 5456.565932228,
-      "netFlow": -1892.951706319,
-      "pctSearchingIn": 13.82,
-      "pctSearchingOut": 19.71
+      "inflow": 3628.333404822,
+      "outflow": 5519.152195081,
+      "netFlow": -1890.818790259,
+      "pctSearchingIn": 13.08,
+      "pctSearchingOut": 18.63
     },
     "Mobile, AL": {
-      "inflow": 1158.245157195,
-      "outflow": 1355.080852697,
-      "netFlow": -196.835695502,
-      "pctSearchingIn": 60.19,
-      "pctSearchingOut": 63.89
+      "inflow": 1069.135042223,
+      "outflow": 1408.240292062,
+      "netFlow": -339.10524984,
+      "pctSearchingIn": 55.48,
+      "pctSearchingOut": 62.15
     },
     "Myrtle Beach, SC": {
-      "inflow": 4617.299889448,
-      "outflow": 905.646884384,
-      "netFlow": 3711.653005064,
-      "pctSearchingIn": 76.41,
-      "pctSearchingOut": 38.85
+      "inflow": 4880.492414977,
+      "outflow": 917.09665768,
+      "netFlow": 3963.395757296,
+      "pctSearchingIn": 77.49,
+      "pctSearchingOut": 39.28
     },
     "Nashville, TN": {
-      "inflow": 5863.677201601,
-      "outflow": 4740.580583353,
-      "netFlow": 1123.096618247,
-      "pctSearchingIn": 28.61,
-      "pctSearchingOut": 24.47
+      "inflow": 5854.729171733,
+      "outflow": 4838.132011812,
+      "netFlow": 1016.597159921,
+      "pctSearchingIn": 28.19,
+      "pctSearchingOut": 24.49
     },
     "New Orleans, LA": {
-      "inflow": 3091.960665425,
-      "outflow": 1715.167840692,
-      "netFlow": 1376.792824734,
-      "pctSearchingIn": 31.89,
-      "pctSearchingOut": 20.62
+      "inflow": 2834.096330787,
+      "outflow": 1494.491708714,
+      "netFlow": 1339.604622073,
+      "pctSearchingIn": 37.18,
+      "pctSearchingOut": 23.79
     },
     "New York, NY": {
-      "inflow": 14783.986751799,
-      "outflow": 41927.086978263,
-      "netFlow": -27143.100226464,
-      "pctSearchingIn": 8.82,
-      "pctSearchingOut": 21.53
+      "inflow": 14796.432880413,
+      "outflow": 40529.401776964,
+      "netFlow": -25732.968896552,
+      "pctSearchingIn": 8.81,
+      "pctSearchingOut": 20.93
     },
     "North Port, FL": {
-      "inflow": 7510.156236413,
-      "outflow": 1637.146665554,
-      "netFlow": 5873.009570858,
-      "pctSearchingIn": 72.55,
-      "pctSearchingOut": 36.55
+      "inflow": 7019.947513534,
+      "outflow": 1476.531297048,
+      "netFlow": 5543.416216485,
+      "pctSearchingIn": 72.82,
+      "pctSearchingOut": 36.04
     },
     "Oklahoma City, OK": {
-      "inflow": 1605.807733725,
-      "outflow": 1650.756596545,
-      "netFlow": -44.94886282,
-      "pctSearchingIn": 27.54,
-      "pctSearchingOut": 28.1
+      "inflow": 1612.942933746,
+      "outflow": 1803.305350564,
+      "netFlow": -190.362416818,
+      "pctSearchingIn": 24.51,
+      "pctSearchingOut": 26.64
     },
     "Omaha, NE": {
-      "inflow": 847.977930096,
-      "outflow": 938.760358815,
-      "netFlow": -90.782428719,
-      "pctSearchingIn": 32.19,
-      "pctSearchingOut": 34.45
+      "inflow": 794.846422129,
+      "outflow": 774.152253102,
+      "netFlow": 20.694169027,
+      "pctSearchingIn": 28.26,
+      "pctSearchingOut": 27.73
     },
     "Orlando, FL": {
-      "inflow": 13029.796514431,
-      "outflow": 7288.047687173,
-      "netFlow": 5741.748827257,
-      "pctSearchingIn": 40.77,
-      "pctSearchingOut": 27.8
+      "inflow": 12502.545514264,
+      "outflow": 7623.143403702,
+      "netFlow": 4879.402110563,
+      "pctSearchingIn": 38.43,
+      "pctSearchingOut": 27.57
     },
     "Palm Bay, FL": {
-      "inflow": 2392.589898745,
-      "outflow": 726.985769733,
-      "netFlow": 1665.604129012,
-      "pctSearchingIn": 71.47,
-      "pctSearchingOut": 43.22
+      "inflow": 2255.705808269,
+      "outflow": 637.570537811,
+      "netFlow": 1618.135270458,
+      "pctSearchingIn": 73.04,
+      "pctSearchingOut": 43.37
     },
     "Pensacola, FL": {
-      "inflow": 1679.019920941,
-      "outflow": 345.5398229,
-      "netFlow": 1333.48009804,
-      "pctSearchingIn": 75.41,
-      "pctSearchingOut": 38.69
+      "inflow": 1703.319487815,
+      "outflow": 368.663841354,
+      "netFlow": 1334.655646461,
+      "pctSearchingIn": 73.75,
+      "pctSearchingOut": 37.81
     },
     "Philadelphia, PA": {
-      "inflow": 10962.991876835,
-      "outflow": 10651.418391887,
-      "netFlow": 311.573484948,
-      "pctSearchingIn": 15.05,
-      "pctSearchingOut": 14.68
+      "inflow": 10879.610695278,
+      "outflow": 11170.275009665,
+      "netFlow": -290.664314387,
+      "pctSearchingIn": 14.75,
+      "pctSearchingOut": 15.08
     },
     "Phoenix, AZ": {
-      "inflow": 16234.659245647,
-      "outflow": 15640.728617772,
-      "netFlow": 593.930627875,
-      "pctSearchingIn": 26.36,
-      "pctSearchingOut": 25.64
+      "inflow": 13333.054651715,
+      "outflow": 16633.533184979,
+      "netFlow": -3300.478533264,
+      "pctSearchingIn": 23.49,
+      "pctSearchingOut": 27.69
     },
     "Pittsburgh, PA": {
-      "inflow": 3165.668574473,
-      "outflow": 2414.259029366,
-      "netFlow": 751.409545106,
-      "pctSearchingIn": 21.6,
-      "pctSearchingOut": 17.36
+      "inflow": 3308.792893884,
+      "outflow": 2459.237092533,
+      "netFlow": 849.55580135,
+      "pctSearchingIn": 21.53,
+      "pctSearchingOut": 16.94
     },
     "Portland, ME": {
-      "inflow": 2888.209127821,
-      "outflow": 815.222067603,
-      "netFlow": 2072.987060217,
-      "pctSearchingIn": 64.61,
-      "pctSearchingOut": 34.01
+      "inflow": 3496.153943364,
+      "outflow": 795.889304449,
+      "netFlow": 2700.264638915,
+      "pctSearchingIn": 64.7,
+      "pctSearchingOut": 29.44
     },
     "Portland, OR": {
-      "inflow": 12733.652765644,
-      "outflow": 12678.018255669,
-      "netFlow": 55.634509975,
-      "pctSearchingIn": 16.02,
-      "pctSearchingOut": 15.97
+      "inflow": 12868.211203924,
+      "outflow": 12296.826306059,
+      "netFlow": 571.384897865,
+      "pctSearchingIn": 16.33,
+      "pctSearchingOut": 15.72
     },
     "Raleigh, NC": {
-      "inflow": 5452.083606915,
-      "outflow": 4435.275780105,
-      "netFlow": 1016.80782681,
-      "pctSearchingIn": 33.57,
-      "pctSearchingOut": 29.14
+      "inflow": 5271.102994155,
+      "outflow": 4620.290404369,
+      "netFlow": 650.812589786,
+      "pctSearchingIn": 33.37,
+      "pctSearchingOut": 30.51
     },
     "Reno, NV": {
-      "inflow": 2859.994850686,
-      "outflow": 1173.910123146,
-      "netFlow": 1686.08472754,
-      "pctSearchingIn": 62.0,
-      "pctSearchingOut": 40.11
+      "inflow": 2789.01366793,
+      "outflow": 1183.012476608,
+      "netFlow": 1606.001191322,
+      "pctSearchingIn": 61.62,
+      "pctSearchingOut": 40.51
     },
     "Richmond, VA": {
-      "inflow": 2425.138403331,
-      "outflow": 1359.970386806,
-      "netFlow": 1065.168016525,
-      "pctSearchingIn": 39.77,
-      "pctSearchingOut": 27.02
+      "inflow": 2356.773536905,
+      "outflow": 1197.021507956,
+      "netFlow": 1159.752028949,
+      "pctSearchingIn": 43.9,
+      "pctSearchingOut": 28.44
     },
     "Rochester, NY": {
-      "inflow": 2141.292063775,
-      "outflow": 591.788892523,
-      "netFlow": 1549.503171251,
-      "pctSearchingIn": 62.99,
-      "pctSearchingOut": 31.99
+      "inflow": 2115.365165498,
+      "outflow": 441.910644466,
+      "netFlow": 1673.454521032,
+      "pctSearchingIn": 62.91,
+      "pctSearchingOut": 26.16
     },
     "Sacramento, CA": {
-      "inflow": 11902.885297799,
-      "outflow": 6675.721045871,
-      "netFlow": 5227.164251928,
-      "pctSearchingIn": 36.31,
-      "pctSearchingOut": 24.22
+      "inflow": 11883.341027459,
+      "outflow": 7093.81702962,
+      "netFlow": 4789.523997839,
+      "pctSearchingIn": 35.03,
+      "pctSearchingOut": 24.35
     },
     "Salt Lake City, UT": {
-      "inflow": 3293.09945592,
-      "outflow": 3639.853788829,
-      "netFlow": -346.75433291,
-      "pctSearchingIn": 23.52,
-      "pctSearchingOut": 25.37
+      "inflow": 3067.894735906,
+      "outflow": 3720.342881733,
+      "netFlow": -652.448145826,
+      "pctSearchingIn": 21.83,
+      "pctSearchingOut": 25.3
     },
     "San Antonio, TX": {
-      "inflow": 6129.628415615,
-      "outflow": 2590.635516009,
-      "netFlow": 3538.992899606,
-      "pctSearchingIn": 47.63,
-      "pctSearchingOut": 27.77
+      "inflow": 5548.87961688,
+      "outflow": 2579.523426303,
+      "netFlow": 2969.356190578,
+      "pctSearchingIn": 42.4,
+      "pctSearchingOut": 25.5
     },
     "San Diego, CA": {
-      "inflow": 15882.873359658,
-      "outflow": 14548.221282073,
-      "netFlow": 1334.652077584,
-      "pctSearchingIn": 22.4,
-      "pctSearchingOut": 20.91
+      "inflow": 14789.022582321,
+      "outflow": 14049.005334227,
+      "netFlow": 740.017248094,
+      "pctSearchingIn": 20.85,
+      "pctSearchingOut": 20.02
     },
     "San Jose, CA": {
-      "inflow": 17527.041676195,
-      "outflow": 39880.067464811,
-      "netFlow": -22353.025788617,
-      "pctSearchingIn": 7.87,
-      "pctSearchingOut": 16.27
+      "inflow": 16215.775070091,
+      "outflow": 38968.775758967,
+      "netFlow": -22753.000688876,
+      "pctSearchingIn": 7.3,
+      "pctSearchingOut": 15.92
     },
     "Savannah, GA": {
-      "inflow": 1315.703379445,
-      "outflow": 670.038805657,
-      "netFlow": 645.664573788,
-      "pctSearchingIn": 63.39,
-      "pctSearchingOut": 46.86
+      "inflow": 1297.702254068,
+      "outflow": 778.549126688,
+      "netFlow": 519.153127381,
+      "pctSearchingIn": 63.11,
+      "pctSearchingOut": 50.65
     },
     "Scranton, PA": {
-      "inflow": 706.196833941,
-      "outflow": 361.009957507,
-      "netFlow": 345.186876433,
-      "pctSearchingIn": 66.99,
-      "pctSearchingOut": 50.92
+      "inflow": 811.494230062,
+      "outflow": 394.378988756,
+      "netFlow": 417.115241306,
+      "pctSearchingIn": 65.02,
+      "pctSearchingOut": 47.46
     },
     "Seattle, WA": {
-      "inflow": 19431.545200105,
-      "outflow": 44159.354201537,
-      "netFlow": -24727.809001432,
-      "pctSearchingIn": 7.19,
-      "pctSearchingOut": 14.96
+      "inflow": 19731.289976033,
+      "outflow": 40280.793402164,
+      "netFlow": -20549.503426132,
+      "pctSearchingIn": 7.08,
+      "pctSearchingOut": 13.47
     },
     "South Bend, IN": {
-      "inflow": 1494.476650102,
-      "outflow": 452.329693513,
-      "netFlow": 1042.146956589,
-      "pctSearchingIn": 73.36,
-      "pctSearchingOut": 45.46
+      "inflow": 1637.0815349,
+      "outflow": 435.958804017,
+      "netFlow": 1201.122730883,
+      "pctSearchingIn": 71.3,
+      "pctSearchingOut": 39.81
     },
     "Spokane, WA": {
-      "inflow": 4589.50121705,
-      "outflow": 904.797598142,
-      "netFlow": 3684.703618908,
-      "pctSearchingIn": 68.34,
-      "pctSearchingOut": 29.85
+      "inflow": 4431.711031556,
+      "outflow": 890.972422285,
+      "netFlow": 3540.738609271,
+      "pctSearchingIn": 69.32,
+      "pctSearchingOut": 31.24
     },
     "Springfield, MA": {
-      "inflow": 836.063990075,
-      "outflow": 664.408219411,
-      "netFlow": 171.655770664,
-      "pctSearchingIn": 55.34,
-      "pctSearchingOut": 49.62
+      "inflow": 855.339819732,
+      "outflow": 592.586759131,
+      "netFlow": 262.753060601,
+      "pctSearchingIn": 56.06,
+      "pctSearchingOut": 46.92
     },
     "St. Louis, MO": {
-      "inflow": 2749.382110989,
-      "outflow": 2295.05106838,
-      "netFlow": 454.33104261,
-      "pctSearchingIn": 19.52,
-      "pctSearchingOut": 16.83
+      "inflow": 2811.651837038,
+      "outflow": 2310.931801233,
+      "netFlow": 500.720035805,
+      "pctSearchingIn": 19.16,
+      "pctSearchingOut": 16.3
     },
     "Syracuse, NY": {
-      "inflow": 523.674404383,
-      "outflow": 792.726397315,
-      "netFlow": -269.051992932,
-      "pctSearchingIn": 34.8,
-      "pctSearchingOut": 44.69
+      "inflow": 575.835679804,
+      "outflow": 806.039696883,
+      "netFlow": -230.204017079,
+      "pctSearchingIn": 33.84,
+      "pctSearchingOut": 41.72
     },
     "Tampa, FL": {
-      "inflow": 9759.805365459,
-      "outflow": 5939.496235126,
-      "netFlow": 3820.309130333,
-      "pctSearchingIn": 36.54,
-      "pctSearchingOut": 25.95
+      "inflow": 9146.293768332,
+      "outflow": 6027.146605514,
+      "netFlow": 3119.147162818,
+      "pctSearchingIn": 33.84,
+      "pctSearchingOut": 25.21
     },
     "Toledo, OH": {
-      "inflow": 656.90642459,
-      "outflow": 364.442600213,
-      "netFlow": 292.463824376,
-      "pctSearchingIn": 55.55,
-      "pctSearchingOut": 40.95
+      "inflow": 774.277015444,
+      "outflow": 361.071795051,
+      "netFlow": 413.205220394,
+      "pctSearchingIn": 58.16,
+      "pctSearchingOut": 39.33
     },
     "Tucson, AZ": {
-      "inflow": 4150.646379057,
-      "outflow": 1406.092340415,
-      "netFlow": 2744.554038643,
-      "pctSearchingIn": 62.69,
-      "pctSearchingOut": 36.28
+      "inflow": 3440.822572479,
+      "outflow": 1452.317402001,
+      "netFlow": 1988.505170478,
+      "pctSearchingIn": 55.71,
+      "pctSearchingOut": 34.68
     },
     "Tulsa, OK": {
-      "inflow": 1223.046228927,
-      "outflow": 546.648905519,
-      "netFlow": 676.397323408,
-      "pctSearchingIn": 46.23,
-      "pctSearchingOut": 27.76
+      "inflow": 1304.428369807,
+      "outflow": 525.755770927,
+      "netFlow": 778.67259888,
+      "pctSearchingIn": 47.8,
+      "pctSearchingOut": 26.96
     },
     "Virginia Beach, VA": {
-      "inflow": 4320.610131923,
-      "outflow": 3336.748113067,
-      "netFlow": 983.862018856,
-      "pctSearchingIn": 32.91,
-      "pctSearchingOut": 27.47
+      "inflow": 3943.683423471,
+      "outflow": 3443.739919865,
+      "netFlow": 499.943503606,
+      "pctSearchingIn": 27.83,
+      "pctSearchingOut": 25.19
     },
     "Washington, DC": {
-      "inflow": 17734.434571694,
-      "outflow": 35521.015556512,
-      "netFlow": -17786.580984818,
-      "pctSearchingIn": 7.34,
-      "pctSearchingOut": 13.7
+      "inflow": 15780.047174072,
+      "outflow": 35377.280265497,
+      "netFlow": -19597.233091425,
+      "pctSearchingIn": 6.88,
+      "pctSearchingOut": 14.2
     },
     "Wichita, KS": {
-      "inflow": 582.713013328,
-      "outflow": 344.495990548,
-      "netFlow": 238.21702278,
-      "pctSearchingIn": 57.85,
-      "pctSearchingOut": 44.8
+      "inflow": 562.525536779,
+      "outflow": 367.622429479,
+      "netFlow": 194.903107299,
+      "pctSearchingIn": 55.92,
+      "pctSearchingOut": 45.33
     },
     "Youngstown, OH": {
-      "inflow": 505.969637662,
-      "outflow": 341.931707192,
-      "netFlow": 164.03793047,
-      "pctSearchingIn": 55.42,
-      "pctSearchingOut": 45.65
+      "inflow": 618.033352715,
+      "outflow": 289.252912423,
+      "netFlow": 328.780440292,
+      "pctSearchingIn": 57.99,
+      "pctSearchingOut": 39.25
     }
   }
 }
