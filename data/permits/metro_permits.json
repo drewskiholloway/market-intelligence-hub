@@ -1,411 +1,411 @@
 {
-  "period": "2026-10",
-  "fetchedAt": "2026-12-22T19:51:25",
+  "period": "2026-11",
+  "fetchedAt": "2026-12-23T19:30:16",
   "source": "Census Bureau Building Permits Survey (BPS)",
   "sourceUrls": {
-    "state": "https://www.census.gov/construction/bps/xls/statemonthly_202610.xls",
-    "msa": "https://www.census.gov/construction/bps/xls/cbsamonthly_202610.xls"
+    "state": "https://www.census.gov/construction/bps/xls/statemonthly_202611.xls",
+    "msa": "https://www.census.gov/construction/bps/xls/cbsamonthly_202611.xls"
   },
   "data": {
     "Houston, TX": {
-      "permit": 37.02,
-      "pctChg": -9
+      "permit": 39.218,
+      "pctChg": -10
     },
     "Dallas, TX": {
-      "permit": 33.443,
+      "permit": 35.492,
       "pctChg": -4
     },
     "Phoenix, AZ": {
-      "permit": 18.036,
-      "pctChg": -11
-    },
-    "Atlanta, GA": {
-      "permit": 17.714,
-      "pctChg": -10
-    },
-    "Austin, TX": {
-      "permit": 12.795,
-      "pctChg": -1
-    },
-    "Tampa, FL": {
-      "permit": 11.439,
-      "pctChg": -4
-    },
-    "Nashville, TN": {
-      "permit": 11.262,
-      "pctChg": -2
-    },
-    "Orlando, FL": {
-      "permit": 11.019,
+      "permit": 19.398,
       "pctChg": -12
     },
-    "Charlotte, NC": {
-      "permit": 10.87,
-      "pctChg": -24
+    "Atlanta, GA": {
+      "permit": 18.624,
+      "pctChg": -11
     },
-    "Los Angeles, CA": {
-      "permit": 10.457,
+    "Austin, TX": {
+      "permit": 13.641,
       "pctChg": -2
     },
-    "Raleigh, NC": {
-      "permit": 10.161,
-      "pctChg": 1
+    "Tampa, FL": {
+      "permit": 12.273,
+      "pctChg": -4
     },
-    "North Port, FL": {
-      "permit": 8.579,
-      "pctChg": -8
+    "Charlotte, NC": {
+      "permit": 12.001,
+      "pctChg": -21
     },
-    "Washington, DC": {
-      "permit": 8.4,
-      "pctChg": -5
-    },
-    "Jacksonville, FL": {
-      "permit": 8.372,
-      "pctChg": 2
-    },
-    "Chicago, IL": {
-      "permit": 8.029,
+    "Nashville, TN": {
+      "permit": 11.92,
       "pctChg": -3
     },
+    "Orlando, FL": {
+      "permit": 11.891,
+      "pctChg": -10
+    },
+    "Los Angeles, CA": {
+      "permit": 11.684,
+      "pctChg": 1
+    },
+    "Raleigh, NC": {
+      "permit": 10.757,
+      "pctChg": -1
+    },
     "New York, NY": {
-      "permit": 8.0,
-      "pctChg": -20
+      "permit": 9.339,
+      "pctChg": -13
+    },
+    "North Port, FL": {
+      "permit": 9.13,
+      "pctChg": -13
+    },
+    "Jacksonville, FL": {
+      "permit": 8.953,
+      "pctChg": 2
+    },
+    "Washington, DC": {
+      "permit": 8.849,
+      "pctChg": -5
+    },
+    "Chicago, IL": {
+      "permit": 8.614,
+      "pctChg": -2
     },
     "Indianapolis, IN": {
-      "permit": 7.796,
+      "permit": 8.284,
       "pctChg": -4
     },
     "San Antonio, TX": {
-      "permit": 7.644,
-      "pctChg": 1
-    },
-    "Riverside, CA": {
-      "permit": 7.606,
-      "pctChg": -8
+      "permit": 8.046,
+      "pctChg": 0
     },
     "Minneapolis, MN": {
-      "permit": 7.518,
-      "pctChg": -1
-    },
-    "Boise City, ID": {
-      "permit": 6.973,
-      "pctChg": 1
-    },
-    "Cape Coral, FL": {
-      "permit": 6.525,
-      "pctChg": -27
-    },
-    "Denver, CO": {
-      "permit": 6.259,
-      "pctChg": -5
-    },
-    "Sacramento, CA": {
-      "permit": 6.182,
-      "pctChg": -8
-    },
-    "Greenville, SC": {
-      "permit": 6.104,
+      "permit": 7.979,
       "pctChg": -3
     },
+    "Riverside, CA": {
+      "permit": 7.848,
+      "pctChg": -11
+    },
+    "Boise City, ID": {
+      "permit": 7.497,
+      "pctChg": 2
+    },
+    "Cape Coral, FL": {
+      "permit": 7.005,
+      "pctChg": -26
+    },
     "Oklahoma City, OK": {
-      "permit": 6.053,
-      "pctChg": 9
+      "permit": 6.804,
+      "pctChg": 15
+    },
+    "Denver, CO": {
+      "permit": 6.58,
+      "pctChg": -6
+    },
+    "Sacramento, CA": {
+      "permit": 6.487,
+      "pctChg": -9
+    },
+    "Greenville, SC": {
+      "permit": 6.46,
+      "pctChg": -5
     },
     "Wilmington, NC": {
-      "permit": 5.906,
-      "pctChg": 7
+      "permit": 6.293,
+      "pctChg": 6
     },
     "Lakeland, FL": {
-      "permit": 5.699,
+      "permit": 6.069,
       "pctChg": -1
     },
+    "Miami, FL": {
+      "permit": 6.011,
+      "pctChg": 20
+    },
     "Las Vegas, NV": {
-      "permit": 5.683,
+      "permit": 5.985,
       "pctChg": -29
     },
-    "Miami, FL": {
-      "permit": 5.571,
-      "pctChg": 21
-    },
     "Philadelphia, PA": {
-      "permit": 5.422,
+      "permit": 5.826,
       "pctChg": -19
     },
     "Myrtle Beach, SC": {
-      "permit": 5.347,
-      "pctChg": -5
+      "permit": 5.712,
+      "pctChg": -4
     },
     "Charleston, SC": {
-      "permit": 5.32,
-      "pctChg": 8
+      "permit": 5.63,
+      "pctChg": 6
     },
     "Seattle, WA": {
-      "permit": 5.189,
-      "pctChg": 0
+      "permit": 5.494,
+      "pctChg": -2
     },
     "Kansas City, MO": {
-      "permit": 4.971,
-      "pctChg": 11
+      "permit": 5.401,
+      "pctChg": 14
     },
     "Columbus, OH": {
-      "permit": 4.898,
-      "pctChg": 8
+      "permit": 5.269,
+      "pctChg": 4
     },
     "Ocala, FL": {
-      "permit": 4.787,
-      "pctChg": -1
+      "permit": 5.162,
+      "pctChg": 3
     },
     "Portland, OR": {
-      "permit": 4.619,
-      "pctChg": -11
+      "permit": 4.933,
+      "pctChg": -12
     },
     "Fayetteville, AR": {
-      "permit": 4.311,
+      "permit": 4.566,
       "pctChg": -12
     },
     "Knoxville, TN": {
-      "permit": 4.01,
-      "pctChg": -4
-    },
-    "Detroit, MI": {
-      "permit": 3.936,
+      "permit": 4.31,
       "pctChg": -6
     },
-    "Columbia, SC": {
-      "permit": 3.899,
-      "pctChg": -8
-    },
-    "Cincinnati, OH": {
-      "permit": 3.878,
-      "pctChg": 5
+    "Detroit, MI": {
+      "permit": 4.233,
+      "pctChg": -6
     },
     "Spartanburg, SC": {
-      "permit": 3.87,
+      "permit": 4.186,
       "pctChg": 11
     },
-    "McAllen, TX": {
-      "permit": 3.82,
-      "pctChg": -3
+    "Columbia, SC": {
+      "permit": 4.167,
+      "pctChg": -10
+    },
+    "Cincinnati, OH": {
+      "permit": 4.134,
+      "pctChg": 3
     },
     "Port St. Lucie, FL": {
-      "permit": 3.816,
-      "pctChg": 0
+      "permit": 4.083,
+      "pctChg": 1
     },
-    "Richmond, VA": {
-      "permit": 3.768,
+    "McAllen, TX": {
+      "permit": 4.062,
       "pctChg": -4
     },
     "Winston, NC": {
-      "permit": 3.701,
+      "permit": 4.014,
       "pctChg": -1
     },
-    "St. Louis, MO": {
-      "permit": 3.628,
-      "pctChg": 1
-    },
-    "Provo, UT": {
-      "permit": 3.544,
-      "pctChg": -23
-    },
-    "Boston, MA": {
-      "permit": 3.395,
-      "pctChg": -2
-    },
-    "Wildwood, FL": {
-      "permit": 3.358,
-      "pctChg": 25
-    },
-    "Deltona, FL": {
-      "permit": 3.297,
-      "pctChg": -6
-    },
-    "Huntsville, AL": {
-      "permit": 3.195,
-      "pctChg": 12
-    },
-    "Omaha, NE": {
-      "permit": 3.164,
-      "pctChg": 8
-    },
-    "Palm Bay, FL": {
-      "permit": 3.159,
-      "pctChg": 10
-    },
-    "Pensacola, FL": {
-      "permit": 3.118,
-      "pctChg": 10
-    },
-    "Tucson, AZ": {
-      "permit": 3.1,
-      "pctChg": -1
-    },
-    "Virginia Beach, VA": {
-      "permit": 3.0,
-      "pctChg": 13
-    },
-    "Seaford, DE": {
-      "permit": 2.999,
-      "pctChg": 6
-    },
-    "Louisville, KY": {
-      "permit": 2.94,
+    "Richmond, VA": {
+      "permit": 3.995,
       "pctChg": -5
     },
+    "St. Louis, MO": {
+      "permit": 3.785,
+      "pctChg": -4
+    },
+    "Provo, UT": {
+      "permit": 3.76,
+      "pctChg": -25
+    },
+    "Boston, MA": {
+      "permit": 3.683,
+      "pctChg": -1
+    },
+    "Wildwood, FL": {
+      "permit": 3.559,
+      "pctChg": 23
+    },
+    "Deltona, FL": {
+      "permit": 3.501,
+      "pctChg": -7
+    },
+    "Palm Bay, FL": {
+      "permit": 3.38,
+      "pctChg": 9
+    },
+    "Omaha, NE": {
+      "permit": 3.378,
+      "pctChg": 9
+    },
+    "Huntsville, AL": {
+      "permit": 3.371,
+      "pctChg": 9
+    },
+    "Tucson, AZ": {
+      "permit": 3.294,
+      "pctChg": -2
+    },
+    "Seaford, DE": {
+      "permit": 3.217,
+      "pctChg": 6
+    },
+    "Virginia Beach, VA": {
+      "permit": 3.17,
+      "pctChg": 7
+    },
+    "Pensacola, FL": {
+      "permit": 3.138,
+      "pctChg": 4
+    },
+    "Louisville, KY": {
+      "permit": 3.125,
+      "pctChg": -7
+    },
     "Augusta, GA": {
-      "permit": 2.903,
-      "pctChg": -6
+      "permit": 3.072,
+      "pctChg": -9
     },
     "Durham, NC": {
-      "permit": 2.87,
-      "pctChg": -16
+      "permit": 3.04,
+      "pctChg": -15
     },
     "Punta Gorda, FL": {
-      "permit": 2.79,
-      "pctChg": 26
-    },
-    "Des Moines, IA": {
-      "permit": 2.698,
-      "pctChg": -8
+      "permit": 3.01,
+      "pctChg": 28
     },
     "Tulsa, OK": {
-      "permit": 2.698,
+      "permit": 2.962,
       "pctChg": -15
     },
     "San Diego, CA": {
-      "permit": 2.68,
+      "permit": 2.915,
       "pctChg": -9
     },
-    "Pittsburgh, PA": {
-      "permit": 2.641,
-      "pctChg": -12
+    "Des Moines, IA": {
+      "permit": 2.872,
+      "pctChg": -10
     },
     "Memphis, TN": {
-      "permit": 2.627,
+      "permit": 2.839,
       "pctChg": 1
     },
-    "Birmingham, AL": {
-      "permit": 2.616,
-      "pctChg": -3
+    "Pittsburgh, PA": {
+      "permit": 2.81,
+      "pctChg": -13
     },
     "Crestview, FL": {
-      "permit": 2.584,
-      "pctChg": 26
+      "permit": 2.769,
+      "pctChg": 25
     },
-    "Daphne, AL": {
-      "permit": 2.543,
-      "pctChg": 22
-    },
-    "Gulfport, MS": {
-      "permit": 2.526,
-      "pctChg": 9
-    },
-    "Salt Lake City, UT": {
-      "permit": 2.452,
-      "pctChg": -3
-    },
-    "San Francisco, CA": {
-      "permit": 2.386,
-      "pctChg": 2
-    },
-    "Hickory, NC": {
-      "permit": 2.382,
-      "pctChg": 18
-    },
-    "Cleveland, OH": {
-      "permit": 2.35,
-      "pctChg": 2
-    },
-    "Killeen, TX": {
-      "permit": 2.317,
-      "pctChg": 9
-    },
-    "Baton Rouge, LA": {
-      "permit": 2.31,
-      "pctChg": -2
-    },
-    "Chattanooga, TN": {
-      "permit": 2.303,
-      "pctChg": 19
-    },
-    "Colorado Springs, CO": {
-      "permit": 2.301,
-      "pctChg": -7
-    },
-    "Baltimore, MD": {
-      "permit": 2.289,
-      "pctChg": -25
-    },
-    "Bakersfield, CA": {
-      "permit": 2.17,
-      "pctChg": -11
-    },
-    "Hilton Head Island, SC": {
-      "permit": 2.17,
-      "pctChg": 8
-    },
-    "Greensboro, NC": {
-      "permit": 2.128,
-      "pctChg": -7
-    },
-    "Stockton, CA": {
-      "permit": 2.068,
+    "Birmingham, AL": {
+      "permit": 2.767,
       "pctChg": -6
     },
-    "Grand Rapids, MI": {
-      "permit": 2.067,
-      "pctChg": -9
+    "Daphne, AL": {
+      "permit": 2.729,
+      "pctChg": 17
     },
-    "Greeley, CO": {
-      "permit": 1.93,
-      "pctChg": 10
+    "Gulfport, MS": {
+      "permit": 2.683,
+      "pctChg": 5
     },
-    "Fresno, CA": {
-      "permit": 1.914,
-      "pctChg": -29
+    "Salt Lake City, UT": {
+      "permit": 2.644,
+      "pctChg": -4
     },
-    "St. George, UT": {
-      "permit": 1.901,
-      "pctChg": -5
+    "Hickory, NC": {
+      "permit": 2.563,
+      "pctChg": 13
     },
-    "Savannah, GA": {
-      "permit": 1.868,
-      "pctChg": -31
-    },
-    "San Jose, CA": {
-      "permit": 1.849,
+    "San Francisco, CA": {
+      "permit": 2.552,
       "pctChg": 1
     },
+    "Cleveland, OH": {
+      "permit": 2.502,
+      "pctChg": 1
+    },
+    "Baton Rouge, LA": {
+      "permit": 2.492,
+      "pctChg": -5
+    },
+    "Killeen, TX": {
+      "permit": 2.445,
+      "pctChg": 9
+    },
+    "Colorado Springs, CO": {
+      "permit": 2.439,
+      "pctChg": -7
+    },
+    "Hilton Head Island, SC": {
+      "permit": 2.405,
+      "pctChg": 10
+    },
+    "Chattanooga, TN": {
+      "permit": 2.394,
+      "pctChg": 15
+    },
+    "Bakersfield, CA": {
+      "permit": 2.321,
+      "pctChg": -10
+    },
+    "Baltimore, MD": {
+      "permit": 2.316,
+      "pctChg": -32
+    },
+    "Greensboro, NC": {
+      "permit": 2.282,
+      "pctChg": -5
+    },
+    "Grand Rapids, MI": {
+      "permit": 2.225,
+      "pctChg": -9
+    },
+    "Stockton, CA": {
+      "permit": 2.22,
+      "pctChg": -5
+    },
+    "Fresno, CA": {
+      "permit": 2.059,
+      "pctChg": -30
+    },
+    "St. George, UT": {
+      "permit": 2.02,
+      "pctChg": -8
+    },
+    "Savannah, GA": {
+      "permit": 1.994,
+      "pctChg": -32
+    },
+    "Greeley, CO": {
+      "permit": 1.984,
+      "pctChg": 5
+    },
     "Little Rock, AR": {
-      "permit": 1.818,
+      "permit": 1.958,
       "pctChg": -17
     },
+    "San Jose, CA": {
+      "permit": 1.948,
+      "pctChg": -1
+    },
     "Naples, FL": {
-      "permit": 1.807,
-      "pctChg": 6
+      "permit": 1.939,
+      "pctChg": 8
     },
     "Visalia, CA": {
-      "permit": 1.793,
-      "pctChg": 35
-    },
-    "Albuquerque, NM": {
-      "permit": 1.732,
-      "pctChg": 11
+      "permit": 1.861,
+      "pctChg": 29
     },
     "Lafayette, LA": {
-      "permit": 1.722,
+      "permit": 1.852,
       "pctChg": -5
     },
     "Lubbock, TX": {
-      "permit": 1.722,
-      "pctChg": -2
+      "permit": 1.837,
+      "pctChg": -3
     },
-    "El Paso, TX": {
-      "permit": 1.655,
-      "pctChg": 5
+    "Albuquerque, NM": {
+      "permit": 1.788,
+      "pctChg": 7
     },
     "Corpus Christi, TX": {
-      "permit": 1.652,
+      "permit": 1.755,
       "pctChg": -11
+    },
+    "Panama City, FL": {
+      "permit": 1.746,
+      "pctChg": -1
     }
   }
 }
